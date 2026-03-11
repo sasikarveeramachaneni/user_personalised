@@ -13,9 +13,6 @@ OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 MODEL_NAME = "meta-llama/llama-3-8b-instruct"
 
 
-
-
-
 async def get_ai_response_with_context(messages: list):
     headers = {
         "Authorization": f"Bearer {OPENROUTER_API_KEY}",
